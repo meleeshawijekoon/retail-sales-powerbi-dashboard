@@ -1,6 +1,7 @@
 ## Project Overview
 An interactive retail sales analysis project developed using Microsoft Power BI.
 
+
 ## Tools Used
 - Microsoft Power BI
 - Power Query
